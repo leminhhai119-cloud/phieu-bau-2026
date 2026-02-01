@@ -1,0 +1,5 @@
+{
+  "name": "Chung Cư 2026 Ballot Generator",
+  "description": "Ứng dụng tạo phiếu dự và biểu quyết hội nghị nhà chung cư với mã QR từ file Excel/Danh sách, hỗ trợ xuất Word khổ A4 chuẩn.",
+  "requestFramePermissions": []
+}
